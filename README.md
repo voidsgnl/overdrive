@@ -26,12 +26,28 @@ See [architecture overview](docs/architecture/overview.md).
 
 ## Development
 
-Install Bun, then run:
+Requirements: Node.js 20 or newer and npm.
+
+Install dependencies and start the CLI:
 
 ```bash
-bun install
-bun run dev
-bun run check
+npm install
+npm run dev
+```
+
+Run validation:
+
+```bash
+npm run check
+```
+
+Other useful commands:
+
+```bash
+npm run typecheck
+npm test
+npm run lint
+npm run format
 ```
 
 The initial scaffold is intentionally minimal. Implementations will be added incrementally as package contracts stabilize.
